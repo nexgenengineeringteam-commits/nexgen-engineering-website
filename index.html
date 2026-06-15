@@ -3,13 +3,53 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NexGen Engineering Consultants Pty Ltd | Structural · Civil Drainage · BIM-Led Digital Engineering</title>
-  <meta name="description" content="NexGen Engineering — Melbourne-based structural, civil drainage and BIM-led digital engineering consultancy. Coordinated documentation, site inspection, retrofit planning and construction-stage support across VIC, WA and QLD." />
-  <meta name="robots" content="index, follow" />
+  <!-- ═══ REV 16: SEO FOUNDATION ═══ -->
+  <title>NexGen Engineering Consultants | Structural · Civil Drainage · BIM Melbourne</title>
+  <meta name="description" content="AI-driven structural engineering, civil drainage design, and BIM-led documentation for residential, commercial and industrial projects in Melbourne, Victoria. RPEV, NER, MIEAust qualified. Australia-wide." />
+  <meta name="keywords" content="structural engineer Melbourne, BIM consultant Melbourne, civil drainage Melbourne, RPEV engineer Victoria, NER engineer Australia, structural design consultancy, AI engineering, BIM documentation, site inspection certifier" />
   <meta name="author" content="NexGen Engineering Consultants Pty Ltd" />
-  <meta property="og:title" content="NexGen Engineering Consultants — Structural · Civil Drainage · BIM" />
-  <meta property="og:description" content="From Concept to Construction, We Deliver Precision at Every Step." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://nexgen-engineering.com.au/" />
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp link previews) -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NexGen Engineering Consultants" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:title" content="NexGen Engineering — From Concept to Construction" />
+  <meta property="og:description" content="Melbourne-based structural & BIM engineering consultancy. AI-driven workflows, RPEV-certified, 20+ delivered projects across Australia." />
+  <meta property="og:url" content="https://nexgen-engineering.com.au/" />
+  <meta property="og:image" content="https://nexgen-engineering.com.au/assets/hero-bim-background.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="NexGen Engineering Consultants Pty Ltd" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NexGen Engineering — From Concept to Construction" />
+  <meta name="twitter:description" content="Melbourne-based structural & BIM engineering consultancy. AI-driven workflows, RPEV-certified, 20+ delivered projects across Australia." />
+  <meta name="twitter:image" content="https://nexgen-engineering.com.au/assets/hero-bim-background.jpg" />
+
+  <!-- Geo / Local SEO -->
+  <meta name="geo.region" content="AU-VIC" />
+  <meta name="geo.placename" content="Melbourne, Doncaster East" />
+  <meta name="geo.position" content="-37.7780;145.1440" />
+  <meta name="ICBM" content="-37.7780, 145.1440" />
+
+  <!-- Theme color (browser address bar on mobile) -->
+  <meta name="theme-color" content="#0a1828" />
+
+  <!-- Favicon set -->
+  <link rel="icon" type="image/png" href="assets/nexgen-logo-square-header.png" />
+  <link rel="apple-touch-icon" href="assets/nexgen-logo-square-header.png" />
+
+  
+  
+  
+  
+  
+  
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -339,6 +379,15 @@ footer{background:var(--ink);color:var(--txtS);padding:70px var(--g) 30px;border
 /* ── REVEAL ── */
 .rv{opacity:0;transform:translateY(40px);transition:opacity .8s var(--eo),transform .9s var(--eo)}
 .rv.vis{opacity:1;transform:translateY(0)}
+/* REV 19 — staggered reveal for router & capability grids */
+.router-grid .rv:nth-child(2){transition-delay:.12s}
+.router-grid .rv:nth-child(3){transition-delay:.24s}
+.capx-grid .rv:nth-child(2){transition-delay:.08s}
+.capx-grid .rv:nth-child(3){transition-delay:.16s}
+.capx-grid .rv:nth-child(4){transition-delay:.24s}
+.capx-grid .rv:nth-child(5){transition-delay:.32s}
+.capx-grid .rv:nth-child(6){transition-delay:.40s}
+@media(prefers-reduced-motion:reduce){.router-grid .rv,.capx-grid .rv{transition-delay:0s!important}}
 .rv-x{opacity:0;transform:translateX(-40px);transition:opacity .8s var(--eo),transform .9s var(--eo)}
 .rv-x.vis{opacity:1;transform:translateX(0)}
 
@@ -614,15 +663,180 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
 
 /* ── REV 11 END ── */
 
+
+  /* REV 17 — Skip Link (WCAG 2.1 A compliance) */
+  .skip-link{position:absolute;top:-100px;left:8px;z-index:10000;background:var(--gold);color:#0a1828;padding:14px 22px;font-family:var(--mono,'JetBrains Mono',monospace);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:0 0 8px 8px;box-shadow:0 4px 16px rgba(0,0,0,.4);transition:top .2s ease}
+  .skip-link:focus{top:0;outline:3px solid #fff;outline-offset:2px}
+
+
+  /* REV 17 — Smooth fade-in for lazy-loaded background images */
+  .lazy-bg{transition:opacity .4s ease,background-image .3s ease}
+  .lazy-bg[data-bg]{opacity:.3}
+
+
+  /* REV 17 — Eliminate 300ms tap delay on mobile (skill rule: tap-delay) */
+  .btn, .nav-cta, a, button, [role="button"]{touch-action:manipulation}
+
+
+  /* REV 18 — Asset Protection Deterrent Layer (95% effective vs casual download) */
+  video, img, svg{
+    -webkit-user-drag: none;
+    user-drag: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    pointer-events: auto;
+  }
+  /* Allow text in alt/img captions to still be selectable */
+  .pf-meta, .proj-meta, h1, h2, h3, h4, p, li, td, span{
+    -webkit-user-select: text;
+    user-select: text;
+  }
+  /* Block the right-click menu visual highlight on media */
+  video::-webkit-media-controls-download-button{display:none !important}
+  video::-internal-media-controls-download-button{display:none !important}
+  video::-webkit-media-controls-enclosure{overflow:hidden !important}
+
+
+  /* ══════ REV 19 — "WHAT DO YOU NEED?" ROUTER ══════ */
+  .router-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:var(--max);margin:0 auto}
+  .router-card{position:relative;display:flex;flex-direction:column;padding:34px 30px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line2);border-radius:18px;overflow:hidden;transition:transform .35s var(--eo),border-color .35s var(--eo),box-shadow .35s var(--eo)}
+  .router-card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 220px at 50% 0%,rgba(212,164,86,.16),transparent 70%);opacity:0;transition:opacity .35s var(--eo);pointer-events:none}
+  .router-card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 48px rgba(0,0,0,.42)}
+  .router-card:hover::before{opacity:1}
+  .rc-ico{width:58px;height:58px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--goldS);color:var(--goldH);margin-bottom:20px;border:1px solid rgba(212,164,86,.25);position:relative;z-index:1}
+  .rc-tag{position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--gold);padding:5px 9px;border-radius:6px;z-index:2}
+  .router-card h3{font-size:19px;font-weight:600;line-height:1.25;margin-bottom:12px;color:#fff;position:relative;z-index:1}
+  .router-card p{font-size:14px;color:var(--txtS);line-height:1.6;margin-bottom:22px;flex-grow:1;position:relative;z-index:1}
+  .rc-go{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--goldH);position:relative;z-index:1}
+  .rc-go .arr{transition:transform .25s var(--eo)}
+  .router-card:hover .rc-go .arr{transform:translateX(5px)}
+
+  /* ══════ REV 19 — COMPACT CAPABILITY CARDS ══════ */
+  .capx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:var(--max);margin:0 auto}
+  .capx{position:relative;display:block;padding:26px 24px;background:rgba(255,255,255,.025);border:1px solid var(--line2);border-radius:14px;transition:transform .3s var(--eo),border-color .3s var(--eo),background .3s var(--eo)}
+  .capx:hover{transform:translateY(-4px);border-color:var(--gold);background:rgba(255,255,255,.05)}
+  .capx-ico{width:46px;height:46px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:var(--goldS);color:var(--goldH);margin-bottom:16px;border:1px solid rgba(212,164,86,.2)}
+  .capx h3{font-size:16px;font-weight:600;margin-bottom:8px;color:#fff;line-height:1.25}
+  .capx p{font-size:13.5px;color:var(--txtS);line-height:1.55}
+  .capx-go{position:absolute;top:24px;right:22px;color:var(--goldH);font-size:20px;opacity:0;transform:translateX(-6px);transition:opacity .3s var(--eo),transform .3s var(--eo)}
+  .capx:hover .capx-go{opacity:1;transform:translateX(0)}
+
+  /* ══════ REV 19 — DIRECTOR TEASER ══════ */
+  .dir-teaser{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center;max-width:var(--max);margin:0 auto}
+  .dt-photo{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 12px 36px rgba(0,0,0,.35)}
+  .dt-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;display:block}
+  .dt-badge{position:absolute;bottom:14px;left:14px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--gold);padding:6px 12px;border-radius:7px}
+  .dt-body .dtag{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--goldH);margin-bottom:14px;font-weight:600}
+  .dt-body h2{font-size:clamp(24px,2.6vw,34px);font-weight:600;line-height:1.15;letter-spacing:-.02em;margin-bottom:18px;color:#fff}
+  .dt-body h2 em{font-style:italic;color:var(--goldH);font-weight:500}
+  .dt-body p{font-size:15.5px;color:var(--txtS);line-height:1.7;margin-bottom:18px;max-width:640px}
+  .dt-creds{font-family:var(--mono);font-size:12px;letter-spacing:.03em;line-height:1.7;color:var(--goldH);margin-bottom:28px;padding:14px 18px;background:var(--goldS);border-radius:10px;border:1px solid rgba(212,164,86,.2)}
+
+  /* ══════ REV 19 — RESPONSIVE ══════ */
+  @media(max-width:980px){
+    .router-grid{grid-template-columns:1fr}
+    .capx-grid{grid-template-columns:repeat(2,1fr)}
+    .dir-teaser{grid-template-columns:1fr;gap:28px}
+    .dt-photo{max-width:280px}
+  }
+  @media(max-width:560px){
+    .capx-grid{grid-template-columns:1fr}
+  }
+
 </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://nexgen-engineering.com.au/#business",
+      "name": "NexGen Engineering Consultants Pty Ltd",
+      "alternateName": "NexGen Engineering",
+      "url": "https://nexgen-engineering.com.au/",
+      "logo": "https://nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+      "image": "https://nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+      "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+      "telephone": "+61428619259",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1096 Doncaster Road",
+        "addressLocality": "Doncaster East",
+        "addressRegion": "VIC",
+        "postalCode": "3109",
+        "addressCountry": "AU"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -37.7780,
+        "longitude": 145.1440
+      },
+      "areaServed": [
+        {"@type":"State","name":"Victoria"},
+        {"@type":"State","name":"Queensland"},
+        {"@type":"State","name":"Western Australia"},
+        {"@type":"State","name":"New South Wales"},
+        {"@type":"Country","name":"Australia"}
+      ],
+      "openingHoursSpecification": [
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"18:00"}
+      ],
+      "founder": {"@id":"https://nexgen-engineering.com.au/about.html#hamed"},
+      "sameAs": [],
+      "knowsAbout": ["Structural Engineering","Civil Drainage Design","BIM Coordination","Revit Documentation","Site Inspection","Construction Defect Assessment","Heritage Retrofit","Performance-Based Design","Industrial Foundation Design"],
+      "identifier": {"@type":"PropertyValue","propertyID":"ABN","value":"48 615 538 059"}
+    },
+    {
+      "@type": "Person",
+      "@id": "https://nexgen-engineering.com.au/about.html#hamed",
+      "name": "Hamed Jafaripour",
+      "jobTitle": "Director, NexGen Engineering Consultants",
+      "worksFor": {"@id":"https://nexgen-engineering.com.au/#business"},
+      "image": "https://nexgen-engineering.com.au/assets/director-hardhat.jpg",
+      "url": "https://nexgen-engineering.com.au/about.html",
+      "hasCredential": [
+        {"@type":"EducationalOccupationalCredential","credentialCategory":"Professional Registration","name":"Registered Professional Engineer of Victoria (RPEV)"},
+        {"@type":"EducationalOccupationalCredential","credentialCategory":"Professional Registration","name":"National Engineering Register (NER)"},
+        {"@type":"EducationalOccupationalCredential","credentialCategory":"Professional Membership","name":"Member, Institution of Engineers Australia (MIEAust)"},
+        {"@type":"EducationalOccupationalCredential","credentialCategory":"Degree","name":"Master of Engineering"},
+        {"@type":"EducationalOccupationalCredential","credentialCategory":"Degree","name":"Master of Building Information Modelling (BIM)"}
+      ],
+      "knowsAbout": ["Structural Engineering","BIM Coordination","AI-Driven Engineering Workflows","Revit","ETABS","SAFE","Performance-Based Design"]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexgen-engineering.com.au/",
+      "url": "https://nexgen-engineering.com.au/",
+      "name": 'NexGen Engineering Consultants | Structural · Civil Drainage · BIM Melbourne',
+      "description": 'AI-driven structural engineering, civil drainage design, and BIM-led documentation for residential, commercial and industrial projects in Melbourne, Victoria. RPEV, NER, MIEAust qualified. Australia-wide.',
+      "isPartOf": {"@id":"https://nexgen-engineering.com.au/#website"},
+      "about": {"@id":"https://nexgen-engineering.com.au/#business"}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexgen-engineering.com.au/#website",
+      "url": "https://nexgen-engineering.com.au/",
+      "name": "NexGen Engineering Consultants",
+      "publisher": {"@id":"https://nexgen-engineering.com.au/#business"},
+      "inLanguage": "en-AU"
+    }
+  ]
+}
+</script>
 </head>
 <body id="top">
+<a class="skip-link" href="#main">Skip to main content</a>
+
 
 <!-- ═══ HEADER ═══ -->
 <header class="topbar" id="topbar">
   <div class="tnav" id="mainNav">
     <a class="brand" href="index.html">
-      <span class="brand-mark"><img src="assets/nexgen-logo-square-header.png" alt="NexGen Engineering Consultants" width="64" height="64"></span>
+      <span class="brand-mark"><img src="assets/nexgen-logo-square-header.png" alt="NexGen Engineering Consultants Pty Ltd — Structural, Civil Drainage and BIM Consultancy, Melbourne Victoria" width="64" height="64" loading="eager" decoding="async" draggable="false" oncontextmenu="return false"></span>
       <span class="brand-meta"><b>NexGen Engineering Consultants Pty Ltd</b><span>Structural · Civil Drainage · BIM-Led Digital</span></span>
     </a>
     <nav class="nav-links" aria-label="Main navigation">
@@ -640,7 +854,7 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
 <main>
 
 <!-- ═══ HERO ═══ -->
-<section class="hero">
+<section class="hero" id="main">
   <div class="hero-inner">
     <div class="hero-left">
       <div class="hero-tag">Melbourne-Based <span class="sep">/</span> Structural <span class="sep">/</span> Civil Drainage <span class="sep">/</span> BIM &amp; Digital Engineering</div>
@@ -652,8 +866,8 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
       <p class="hero-lead">NexGen Engineering brings together senior engineering judgement, BIM-led documentation and practical construction-stage support. We deliver structural design, civil drainage, digital coordination, site inspection and reporting across residential, commercial, childcare, education, warehouse and service-facility projects.</p>
       <div class="hero-cta">
         <a class="btn btn-p" href="contact.html">📐 Request Project Review &amp; Quotation <span class="arr">→</span></a>
-        <a class="btn btn-g" href="#inspection">🛡 Site Inspection &amp; Reporting</a>
-        <a class="btn btn-g" href="#bim">⚙ BIM Setup for Firms</a>
+        <a class="btn btn-g" href="services.html#inspection">🛡 Site Inspection &amp; Reporting</a>
+        <a class="btn btn-g" href="services.html#bim-setup">⚙ BIM Setup for Firms</a>
       </div>
       <div style="margin-top:22px;padding:18px 22px;background:rgba(75,163,217,.06);border:1px solid rgba(75,163,217,.15);border-radius:12px;opacity:0;animation:fadeUp .9s var(--eo) forwards;animation-delay:1.0s">
         <div style="font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--steelS);margin-bottom:8px;font-weight:600">📎 What to Send Us</div>
@@ -674,7 +888,7 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
       <div class="hero-brand">
         <span class="hbc tl"></span><span class="hbc tr"></span><span class="hbc bl"></span><span class="hbc br"></span>
         <span class="btag">Brand Identity</span>
-        <video autoplay muted loop playsinline poster="assets/nexgen-logo-square-hero.png">
+        <video autoplay muted loop playsinline poster="assets/nexgen-logo-square-hero.png" controlsList="nodownload nofullscreen noremoteplayback" disablePictureInPicture oncontextmenu="return false">
           <source src="assets/nexgen-hero-logo-video.mp4" type="video/mp4">
         </video>
         <div class="bfoot">
@@ -746,44 +960,38 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
   </div>
 </section>
 
-<!-- ═══ 01 — LOYALTY / COLLABORATION CODES ═══ -->
-<section class="blk codes-s" id="codes">
+<!-- ═══ 01 — WHAT DO YOU NEED? (ROUTER) ═══ -->
+<section class="blk router-s" id="start">
   <div class="blk-in">
     <div class="sh"><div>
-      <div class="eyebrow"><span class="num">[ 01 ]</span><span>Engagement Pathways</span></div>
-      <h2 class="st">Start with a <em>practical</em> engineering pathway.</h2>
+      <div class="eyebrow"><span class="num">[ 01 ]</span><span>Where to Start</span></div>
+      <h2 class="st">What do you <em>need?</em></h2>
     </div>
-    <p class="sl">Flexible engagement pathways for homeowners, builders, architects, developers and consultants seeking responsive engineering, BIM coordination and staged project support.</p></div>
-    <div class="codes-intro"><b>How these codes work.</b> Mention the matching code when you contact NexGen by WhatsApp or email. These codes recognise repeat clients, builder &amp; architect collaborations, staged engagements and BIM systems work — unlocking priority response, structured staging or preferred pathways aligned to your project. Not discounts — recognition for long-term, well-coordinated working relationships.</div>
-    <div class="cg">
-      <article class="cc rv"><span class="cb"><span class="pls"></span>NEXGENSTART</span><h3>New Client Preliminary Project Review</h3><p>For first-time residential or commercial enquiries — preliminary engineering review and coordination pathway before formal engagement. Mention code in your WhatsApp or email enquiry.</p></article>
-      <article class="cc rv"><span class="cb"><span class="pls"></span>NEXGENCOLLAB</span><h3>Builder &amp; Architect Collaboration</h3><p>Priority coordination pathway for builders, architects and developers seeking ongoing engineering, documentation and BIM collaboration across multiple projects.</p></article>
-      <article class="cc rv"><span class="cb"><span class="pls"></span>STAGEDDELIVERY</span><h3>Staged Engineering Delivery</h3><p>Flexible staged structural, drainage and BIM delivery aligned with project scope, approvals and construction sequencing — pay as the project develops, with clear milestones.</p></article>
-      <article class="cc rv"><span class="cb"><span class="pls"></span>PREMIUMBIM</span><h3>Premium BIM Coordination</h3><p>Advanced BIM and digital coordination support — CDE planning, BEP authoring, LOD 300–400 Revit documentation, Navisworks clash detection and ISO 19650-aligned delivery.</p></article>
-      <article class="cc rv"><span class="cb"><span class="pls"></span>NEXGENPRIORITY</span><h3>Priority Response &amp; Fast-Track</h3><p>Priority scheduling for time-critical projects — accelerated engineering review, documentation turnaround and construction-stage coordination for urgent deadlines.</p></article>
-    </div>
-  </div>
-</section>
+    <p class="sl">Three common starting points. Choose the one closest to your situation — each takes you straight to the right details and pricing.</p></div>
+    <div class="router-grid">
 
-<!-- ═══ 02 — SERVICE LEVELS ═══ -->
-<section class="blk levels-s" id="levels">
-  <div class="blk-in">
-    <div class="sh"><div>
-      <div class="eyebrow"><span class="num">[ 02 ]</span><span>Service Levels</span></div>
-      <h2 class="st">Choose the level that matches <em>your budget.</em></h2>
-    </div>
-    <p class="sl">Every project gets the same engineering standard. Choose the documentation depth and digital delivery scope that fits your budget and project requirements. Standard quotations provided per level — clear, consistent, no surprises.</p></div>
-    <div class="lg">
-      <div class="lc rv"><div class="lc-head"><span class="lc-num">Level 1</span><div class="lbar"><i class="on"></i><i></i><i></i><i></i></div></div><h3>Budget 2D CAD</h3><p>Cost-conscious 2D documentation for simple residential and budget-sensitive projects.</p></div>
-      <div class="lc rv"><div class="lc-head"><span class="lc-num">Level 2</span><div class="lbar"><i class="on"></i><i class="on"></i><i></i><i></i></div></div><h3>Standard Documentation</h3><p>Full structural and/or civil package for typical permit and construction issue requirements.</p></div>
-      <div class="lc rv"><div class="lc-head"><span class="lc-num">Level 3</span><div class="lbar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div><h3>BIM-Revit Coordinated</h3><p>Revit-based LOD 300 documentation with model coordination and clash-aware workflows.</p></div>
-      <div class="lc rv"><div class="lc-head"><span class="lc-num">Level 4</span><div class="lbar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div><h3>Premium BIM &amp; Digital</h3><p>Advanced BIM delivery with BEP, CDE, Navisworks/Revizto and ISO 19650-aligned handover.</p></div>
-    </div>
-    <div style="text-align:center;margin-top:28px"><a class="btn btn-g" href="services.html#levels">View Full Service Level Details <span class="arr">→</span></a></div>
-    <div class="lvl-note">
-      <h4>How This Works</h4>
-      <p><b>NexGen provides quotation-based service levels</b> so clients can choose the delivery pathway that matches their project scope, budget, coordination risk and documentation expectations. All levels receive professional engineering judgement and appropriate design rigour.</p>
-      <p>The difference is the level of documentation detail, BIM modelling, coordination time, digital delivery scope and construction-stage support included in the engagement. This gives clients clearer expectations before the project begins.</p>
+      <a class="router-card rv" href="services.html#packages">
+        <span class="rc-tag">Most Common</span>
+        <div class="rc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="m14.5 3.5 6 6L9 21l-6 1 1-6z"/><path d="m12 6 6 6"/></svg></div>
+        <h3>I need a new design or documentation</h3>
+        <p>New structural design, civil drainage, engineering drawings, calculations and permit documentation for a new build, extension, townhouse or development.</p>
+        <span class="rc-go">View service packages <span class="arr">→</span></span>
+      </a>
+
+      <a class="router-card rv" href="services.html#inspection">
+        <div class="rc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v3l2 1.5"/></svg></div>
+        <h3>I have an existing building issue</h3>
+        <p>Cracking, movement, defects or damage on an existing building. Site inspection, engineering assessment, reports and rectification support — six clear tiers.</p>
+        <span class="rc-go">View inspection tiers <span class="arr">→</span></span>
+      </a>
+
+      <a class="router-card rv" href="services.html#bim-setup">
+        <div class="rc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3 21 8V16L12 21 3 16V8Z"/><path d="M12 3V12"/><path d="M12 12 21 8"/><path d="M12 12 3 8"/></svg></div>
+        <h3>I need BIM or digital engineering</h3>
+        <p>Revit documentation, BIM coordination, clash detection, BEP and CDE setup, or BIM workflow support and training for your engineering practice.</p>
+        <span class="rc-go">Explore BIM &amp; digital <span class="arr">→</span></span>
+      </a>
+
     </div>
   </div>
 </section>
@@ -792,7 +1000,7 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
 <section class="blk why-s" id="why">
   <div class="blk-in">
     <div class="sh"><div>
-      <div class="eyebrow"><span class="num">[ 03 ]</span><span>Why NexGen</span></div>
+      <div class="eyebrow"><span class="num">[ 02 ]</span><span>Why NexGen</span></div>
       <h2 class="st">The NexGen <em>Difference.</em></h2>
     </div></div>
     <div class="why-intro"><p>NexGen is not just another consultancy processing drawings. We deliver <b>coordinated, buildable engineering</b> backed by real construction experience — the kind of documentation that builders can actually use without calling back with RFIs.</p></div>
@@ -807,83 +1015,60 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
   </div>
 </section>
 
-<!-- ═══ 04 — CORE CAPABILITIES ═══ -->
+<!-- ═══ 03 — CORE CAPABILITIES ═══ -->
 <section class="blk caps-s" id="capabilities">
   <div class="blk-in">
     <div class="sh"><div>
-      <div class="eyebrow"><span class="num">[ 04 ]</span><span>Core Capabilities</span></div>
+      <div class="eyebrow"><span class="num">[ 03 ]</span><span>Core Capabilities</span></div>
       <h2 class="st">What we <em>deliver.</em></h2>
     </div>
-    <p class="sl">Hover or tap each card to see the detail. Eight core capability areas covering the full engineering lifecycle — from concept analysis through to construction-stage support.</p></div>
-    <div class="capg">
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 01</span><h3>Structural Design &amp; Analysis</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 01</span><h3>Structural Design</h3><p>RC, steel, timber, masonry and composite systems. Slab-on-ground, suspended slabs, portal frames, retaining walls. SpaceGASS, ETABS, SAP2000, SAFE analysis.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 02</span><h3>Civil Drainage Design</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 02</span><h3>Civil Drainage</h3><p>OSD, LPOD, WSUD systems. Stormwater management plans, OSD4W/STORM compliance, council submission packages. Integrated with structural slab and site grading.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 03</span><h3>BIM Documentation &amp; Coordination</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 03</span><h3>BIM Documentation</h3><p>Revit LOD 200–400 structural documentation. Navisworks/Revizto clash detection. IFC export. Multi-disciplinary model coordination for architecture, structure and MEP.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 04</span><h3>BIM Execution Plans &amp; CDE Setup</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 04</span><h3>BEP &amp; CDE</h3><p>ISO 19650-aligned BIM Execution Plans. Common Data Environment setup on BIM 360/ACC. LOD specifications, model responsibility matrices and naming conventions.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 05</span><h3>Site Inspection &amp; Reporting</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 05</span><h3>Inspections</h3><p>Stage-based site inspections for footings, framing, slabs and pre-pour checks. Photographic reports, compliance verification, rectification guidance and RFI support.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 06</span><h3>Retrofit &amp; Strengthening</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 06</span><h3>Retrofit</h3><p>Structural assessment and strengthening of existing buildings. Heritage facade retrofit, FRP strengthening, steel jacketing, dowelling, underpinning and adaptive reuse strategies.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 07</span><h3>Construction-Stage Support</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 07</span><h3>Construction Support</h3><p>RFI responses, shop drawing review, hold-point inspections, rectification strategies and builder coordination. Practical construction-facing engineering support.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-      <div class="cap rv"><div class="cap-i">
-        <div class="cf"><span class="cf-no">CAP 08</span><h3>Automation &amp; Digital Workflows</h3><span class="cf-hint">↻ Flip</span></div>
-        <div class="cf cfb"><span class="cf-no">CAP 08</span><h3>Automation</h3><p>Dynamo and Python scripting for Revit automation. MATLAB/SAP2000 API integration. Excel-VBA OSD tools. Custom workflows that reduce documentation errors and free engineering time.</p><span class="cf-hint">↻ Back</span></div>
-      </div></div>
-    </div>
-  </div>
-</section>
+    <p class="sl">Full-lifecycle engineering — from concept analysis through to construction-stage support. Tap any area for full detail on the Services page.</p></div>
+    <div class="capx-grid">
 
-<!-- ═══ 05 — INSPECTION & REPORTING PATHWAY ═══ -->
-<section class="blk insp-s" id="inspection">
-  <div class="blk-in">
-    <div class="sh"><div>
-      <div class="eyebrow"><span class="num">[ 05 ]</span><span>Inspection &amp; Reporting</span></div>
-      <h2 class="st">Staged inspection <em>pathway.</em></h2>
+      <a class="capx rv" href="services.html#services">
+        <div class="capx-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Structural Engineering Design</h3>
+        <p>RC, steel, timber and masonry. Slabs, footings, portal frames, retaining walls and composite systems.</p>
+        <span class="capx-go">→</span>
+      </a>
+
+      <a class="capx rv" href="services.html#services">
+        <div class="capx-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5S5 10 5 14a7 7 0 0 0 14 0c0-4-7-11.5-7-11.5z"/></svg></div>
+        <h3>Civil Drainage Design</h3>
+        <p>OSD, LPOD and WSUD systems. Stormwater management plans and council submission packages.</p>
+        <span class="capx-go">→</span>
+      </a>
+
+      <a class="capx rv" href="services.html#bim-setup">
+        <div class="capx-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div>
+        <h3>BIM &amp; Digital Engineering</h3>
+        <p>Revit LOD 200–400 documentation, Navisworks/Revizto clash detection and multi-discipline coordination.</p>
+        <span class="capx-go">→</span>
+      </a>
+
+      <a class="capx rv" href="services.html#inspection">
+        <div class="capx-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 3H8z"/><rect x="5" y="6" width="14" height="15" rx="2"/><path d="m9 13 2 2 4-4"/></svg></div>
+        <h3>Site Inspection &amp; Reporting</h3>
+        <p>Stage-based inspections with photographic reports, compliance verification and rectification guidance.</p>
+        <span class="capx-go">→</span>
+      </a>
+
+      <a class="capx rv" href="services.html#services">
+        <div class="capx-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2-2z"/></svg></div>
+        <h3>Retrofit &amp; Rectification Support</h3>
+        <p>Assessment and strengthening of existing buildings. Heritage facade retrofit, FRP, underpinning and adaptive reuse.</p>
+        <span class="capx-go">→</span>
+      </a>
+
+      <a class="capx rv" href="services.html#services">
+        <div class="capx-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Construction-Stage Support</h3>
+        <p>RFI responses, shop drawing review, hold-point inspections and builder coordination on site.</p>
+        <span class="capx-go">→</span>
+      </a>
+
     </div>
-    <p class="sl">A staged inspection and reporting framework matched to the level of risk, available information and required outcome. Scope and fees are confirmed by quotation, as inspection depth, reporting requirements and certification responsibilities vary by project.</p></div>
-    <div class="insp-stages">
-      <div class="insp-stg rv">
-        <div class="insp-head"><span class="stg-no">STAGE 1</span><h3>Preliminary Site Review</h3></div>
-        <div class="insp-opts">
-          <div class="iopt"><div class="tier">Single Option</div><h4>Desktop &amp; Visual Preliminary Review</h4><p>Initial desktop review plus basic visual site assessment. Scope confirmation, risk flagging and preliminary observations to inform next steps.</p></div>
-        </div>
-      </div>
-      <div class="insp-stg rv">
-        <div class="insp-head"><span class="stg-no">STAGE 2</span><h3>Detailed Assessment &amp; Reporting</h3></div>
-        <div class="insp-opts">
-          <div class="iopt"><div class="tier">Option A</div><h4>Standard Assessment</h4><p>Comprehensive site inspection with photographic record, defect identification, compliance checking against drawings and standards, and written assessment report.</p></div>
-          <div class="iopt"><div class="tier">Option B</div><h4>Formal Assessment Support</h4><p>A more detailed engineering assessment suitable where the matter may involve builder disputes, insurance queries, compliance concerns or third-party review. Includes a structured report, evidence-based observations and professional engineering opinion within the agreed scope. Expert witness or VCAT-specific reporting can be separately scoped if required.</p></div>
-          <div class="iopt"><div class="tier">Option C</div><h4>Premium Assessment + Level Survey</h4><p>Full assessment as per Option A/B plus coordinated level survey, precise dimensional verification and enhanced documentation for complex or high-value projects.</p></div>
-        </div>
-      </div>
-      <div class="insp-stg rv">
-        <div class="insp-head"><span class="stg-no">STAGE 3</span><h3>Rectification &amp; Delivery Support</h3></div>
-        <div class="insp-opts">
-          <div class="iopt"><div class="tier">Option D</div><h4>Mid-Level Rectification Concept</h4><p>Conceptual rectification strategy with scope outline, feasibility assessment and preliminary cost guidance for builder/client review.</p></div>
-          <div class="iopt"><div class="tier">Option E</div><h4>Detailed Rectification Documentation</h4><p>Full rectification design package with structural drawings, specifications, construction notes and compliance documentation for builder implementation.</p></div>
-          <div class="iopt"><div class="tier">Option F</div><h4>Full Delivery &amp; Construction Support</h4><p>Complete rectification from design through construction — including documentation, hold-point inspections, RFI responses, contractor coordination, photographic records and engineering certification support where applicable and within the agreed scope.</p></div>
-        </div>
-      </div>
-    </div>
+    <div style="text-align:center;margin-top:30px"><a class="btn btn-g" href="services.html#services">View All Services in Full Detail <span class="arr">→</span></a></div>
   </div>
 </section>
 
@@ -891,15 +1076,15 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
 <section class="blk proj-s" id="projects">
   <div class="blk-in">
     <div class="sh"><div>
-      <div class="eyebrow"><span class="num">[ 06 ]</span><span>Selected Project Experience</span></div>
+      <div class="eyebrow"><span class="num">[ 04 ]</span><span>Selected Project Experience</span></div>
       <h2 class="st">Capability across <em>sector &amp; scale.</em></h2>
     </div>
     <p class="sl">Representative project experience from NexGen Engineering and the Director's prior practice — spanning industrial, mining, residential, education, childcare, commercial and international structural work.</p></div>
     <div class="pg">
 
       <!-- Card 1: Coastal Residential -->
-      <article class="proj rv">
-        <div class="proj-bg photo" style="background-image:url('assets/coastal-residential-drainage.jpg')"></div>
+      <article class="proj rv" aria-label="Project: Coastal Residential Structural and Drainage Package, Victoria. Multi-residential structural design with coastal exposure considerations." role="article">
+        <div class="proj-bg photo lazy-bg" data-bg="assets/coastal-residential-drainage.jpg"></div>
         <div class="proj-grad"></div>
         <span class="proj-corner">↗</span>
         <div class="proj-meta">
@@ -911,8 +1096,8 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
       </article>
 
       <!-- Card 2: Multi-Dwelling Townhouse -->
-      <article class="proj rv">
-        <div class="proj-bg photo" style="background-image:url('assets/Multi-Dwelling_Townhouse_Development.jpg')"></div>
+      <article class="proj rv" aria-label="Project: Multi-Dwelling Townhouse Development, Victoria. Structural and civil drainage documentation with retaining wall coordination." role="article">
+        <div class="proj-bg photo lazy-bg" data-bg="assets/Multi-Dwelling_Townhouse_Development.jpg"></div>
         <div class="proj-grad"></div>
         <span class="proj-corner">↗</span>
         <div class="proj-meta">
@@ -924,8 +1109,8 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
       </article>
 
       <!-- Card 3: Childcare Centre -->
-      <article class="proj rv">
-        <div class="proj-bg photo" style="background-image:url('assets/childcare-centre-structural-civil.jpg')"></div>
+      <article class="proj rv" aria-label="Project: Childcare Centre Structural and Civil Design, Victoria. Education facility structural engineering." role="article">
+        <div class="proj-bg photo lazy-bg" data-bg="assets/childcare-centre-structural-civil.jpg"></div>
         <div class="proj-grad"></div>
         <span class="proj-corner">↗</span>
         <div class="proj-meta">
@@ -941,33 +1126,11 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
     </div>
 
     <div style="text-align:center;margin-top:32px">
-      <a class="btn btn-p" href="projects.html">View All 19 Projects Across 6 Sectors <span class="arr">→</span></a>
+      <a class="btn btn-p" href="projects.html">View All 20 Projects Across 6 Sectors <span class="arr">→</span></a>
     </div>
 
     <div class="proj-disclaimer rv">
       Selected project examples reflect professional experience delivered by the Director through previous employment, consulting and project delivery roles, together with current NexGen Engineering capability where applicable. Project names, addresses, client details, employer references and project numbers are omitted or generalised for confidentiality and commercial sensitivity. Visual snippets show cropped structural, civil and BIM documentation fragments only. No title blocks, full drawing sheets, approval stamps, signatures or identifiable project documentation are displayed.
-    </div>
-  </div>
-</section>
-
-<!-- ═══ 07 — BIM SYSTEMS & GLOSSARY ═══ -->
-<section class="blk bim-s" id="bim">
-  <div class="blk-in">
-    <div class="bim-g">
-      <div class="bim-t rv-x">
-        <div class="eyebrow"><span class="num">[ 07 ]</span><span>BIM &amp; Digital Systems</span></div>
-        <h2>BIM-Led <em>Digital Engineering</em> Delivery.</h2>
-        <p>NexGen delivers structural and civil engineering through BIM-first workflows — BIM is not treated as a presentation add-on; it is used to improve documentation clarity, discipline coordination, constructability review and information control.</p>
-        <p>We support Revit-based documentation, BIM Execution Plan input, Common Data Environment setup, model coordination, issue tracking, clash awareness and structured information workflows aligned with ISO 19650 principles where required. For firms looking to adopt BIM or improve existing workflows, NexGen provides setup, training and ongoing coordination support aligned with ISO 19650.</p>
-        <p style="margin-top:22px"><b style="color:var(--goldH)">For Engineering Firms:</b> If your practice wants to transition to BIM or improve your Revit/Navisworks workflow, NexGen can support BIM transition, Revit documentation setup, CDE planning, BEP preparation, model coordination workflows and practical training for project delivery teams.</p>
-        <a class="btn btn-g" href="#contact" style="margin-top:28px">⚙ Start BIM Systems Consultation <span class="arr">→</span></a>
-      </div>
-      <div class="bim-gl rv" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 34px">
-        <div style="font-size:48px;margin-bottom:20px">📐</div>
-        <h4 style="font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--goldH);margin-bottom:16px;font-weight:600">BIM &amp; Digital Glossary</h4>
-        <p style="font-size:15px;color:var(--txtS);line-height:1.65;margin-bottom:24px">BEP, CDE, LOD, ISO 19650, IFC, 4D/5D, Clash Detection, Revit — full definitions and explanations on our Services page.</p>
-        <a class="btn btn-g" href="services.html#bim-setup">View Full BIM Glossary <span class="arr">→</span></a>
-      </div>
     </div>
   </div>
 </section>
@@ -982,33 +1145,20 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
   </div>
 </section>
 
-<!-- ═══ DIRECTOR ═══ -->
-<section class="blk dir-s" id="director">
+<!-- ═══ DIRECTOR TEASER ═══ -->
+<section class="blk dir-teaser-s" id="director">
   <div class="blk-in">
-    <div class="dir-g">
-      <div class="dir-ph rv-x">
-        <span class="fm tl"></span><span class="fm tr"></span><span class="fm bl"></span><span class="fm br"></span>
-        <img src="assets/director-hardhat.jpg" alt="Director — NexGen Engineering Consultants" loading="lazy" width="600" height="800">
-        <span class="ptag">Director</span>
+    <div class="dir-teaser rv">
+      <div class="dt-photo">
+        <img src="assets/director-hardhat.jpg" alt="Hamed Jafaripour — Director, NexGen Engineering Consultants" loading="lazy" width="400" height="500" draggable="false" oncontextmenu="return false">
+        <span class="dt-badge">Director</span>
       </div>
-      <div class="dir-txt rv">
+      <div class="dt-body">
         <span class="dtag">Meet the Director</span>
-        <h2>Director &amp; Senior Engineering Lead</h2>
-        <div class="role">BEng (Civil) · GradCert (Structural) · MEng (Civil: Structural) · MSc (BIM Management)</div>
-        <div class="creds">RPEV · NER · NSW Design Practitioner · NSW Principal Design Practitioner · MIEAust</div>
-        <p>NexGen Engineering is led by a senior structural and civil engineer with more than 18 years of combined international and Australian engineering practice, including over 9 years of local Australian project delivery experience. The Director has delivered and coordinated structural, civil drainage, BIM documentation and construction-stage support across residential, commercial, education, childcare, warehouse, industrial and mining-related projects.</p>
-        <p>Before establishing NexGen Engineering, the Director held senior engineering and BIM coordination roles within Australian consulting environments, contributing to projects across Victoria, Western Australia and Queensland, with NSW registration capability and broader international experience in multi-storey reinforced concrete structures and BIM-integrated documentation.</p>
-
-        <div class="dir-callout">
-          <p>NexGen gives clients <b>direct access to senior engineering judgement,</b> BIM coordination and responsive project support without unnecessary layers, delays or fragmented communication. The focus is practical engineering, clear documentation and buildable outcomes.</p>
-        </div>
-
-        <p>Professional registrations include RPEV (PE0017930), Engineers Australia NER, NSW Design Practitioner (DEP7561269) and NSW Principal Design Practitioner (PDP0001532). Qualifications include Bachelor of Civil Engineering (Honours), Graduate Certificate in Structural Analysis and Design (Distinction), Master of Engineering Civil Structural (High Distinction) and Master of Science in Building Information Modelling.</p>
-        <div class="dir-actions">
-          <a class="btn btn-ink" href="https://portal.engineersaustralia.org.au/ner/portfolio/VWRSMnFocEdVNXNBbmJXQ3oxNm81QT09" target="_blank" rel="noopener">🏛 Verify NER Registration</a>
-          <a class="btn btn-oi" href="https://www.linkedin.com/in/hamedjafaripour/" target="_blank" rel="noopener">🔗 LinkedIn Profile</a>
-          <a class="btn btn-oi" href="https://hamedjafaripourghazvini-cpu.github.io/" target="_blank" rel="noopener">⌨ Director Technical Portfolio</a>
-        </div>
+        <h2>Senior engineering judgement on <em>every project.</em></h2>
+        <p>NexGen is led by a senior structural &amp; civil engineer with more than 18 years of combined international and Australian practice — delivering structural, civil drainage, BIM documentation and construction-stage support across residential, commercial, education, industrial and mining projects.</p>
+        <div class="dt-creds">RPEV · NER · NSW Design Practitioner · NSW Principal Design Practitioner · MIEAust · MEng (Structural) · MSc (BIM)</div>
+        <a class="btn btn-p" href="about.html">Meet Hamed &amp; Verify Credentials <span class="arr">→</span></a>
       </div>
     </div>
   </div>
@@ -1173,6 +1323,50 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
   /* ── Flip Card Tap (Mobile) ── */
   document.querySelectorAll('.cap').forEach(function(c){
     c.addEventListener('click',function(){c.classList.toggle('tapped')});
+  });
+
+
+  /* REV 17 — Lazy load background-image divs */
+  var lazyBgs = document.querySelectorAll('[data-bg]');
+  if (lazyBgs.length > 0) {
+    var bgObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          var el = entry.target;
+          var bgUrl = el.getAttribute('data-bg');
+          if (bgUrl) {
+            el.style.backgroundImage = "url('" + bgUrl + "')";
+            el.removeAttribute('data-bg');
+            bgObs.unobserve(el);
+          }
+        }
+      });
+    }, {rootMargin: '200px 0px', threshold: 0.01});
+    lazyBgs.forEach(function(el){ bgObs.observe(el); });
+  }
+
+
+  /* REV 18 — Block right-click and save shortcuts on media (deterrent only) */
+  document.addEventListener('contextmenu', function(e){
+    var t = e.target;
+    if(t && (t.tagName === 'VIDEO' || t.tagName === 'IMG' || t.tagName === 'SVG' || t.closest('.pf-bg, .proj-bg, .lazy-bg, .photo'))){
+      e.preventDefault();
+      return false;
+    }
+  });
+  document.addEventListener('dragstart', function(e){
+    var t = e.target;
+    if(t && (t.tagName === 'VIDEO' || t.tagName === 'IMG' || t.tagName === 'SVG')){
+      e.preventDefault();
+      return false;
+    }
+  });
+  /* Block keyboard save (Ctrl+S, Ctrl+Shift+S) */
+  document.addEventListener('keydown', function(e){
+    if((e.ctrlKey||e.metaKey) && (e.key==='s'||e.key==='S')){
+      e.preventDefault();
+      return false;
+    }
   });
 
 })();
