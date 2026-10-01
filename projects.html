@@ -98,6 +98,9 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
 .brand-meta{display:flex;flex-direction:column;gap:6px;line-height:1.2}
 .brand-meta b{font-weight:600;font-size:16px;letter-spacing:-.01em}
 .brand-meta span{font-family:var(--mono);font-size:11.5px;color:var(--goldH);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.brand-meta b .b-ext{font:inherit;color:inherit;letter-spacing:inherit;text-transform:none}
+@media(max-width:680px){.brand-meta>span{display:none!important}.brand-meta b .b-ext{display:none!important}.nav-cta{display:none!important}}
+.brand-meta b{white-space:nowrap}
 .nav-links{justify-self:center;display:flex;gap:36px;font-size:15px;font-weight:500}
 .nav-links a{position:relative;color:var(--txtS);transition:color .2s;padding:8px 0}
 .nav-links a::after{content:"";position:absolute;left:0;bottom:4px;width:0;height:1.5px;background:var(--gold);transition:width .3s var(--eo)}
@@ -796,7 +799,7 @@ p, h1, h2, h3, h4, h5, h6, a, span, li, label, td, th {
   <div class="tnav" id="mainNav">
     <a class="brand" href="index.html">
       <span class="brand-mark"><img src="assets/nexgen-logo-square-header.png" alt="NexGen Engineering Consultants Pty Ltd — Structural, Civil Drainage and BIM Consultancy, Melbourne Victoria" width="64" height="64" loading="eager" decoding="async" draggable="false" oncontextmenu="return false"></span>
-      <span class="brand-meta"><b>NexGen Engineering Consultants Pty Ltd</b><span>Structural · Civil Drainage · BIM-Led Digital</span></span>
+      <span class="brand-meta"><b>NexGen Engineering<span class="b-ext"> Consultants</span></b><span>Structural · Civil Drainage · BIM-Led Digital</span></span>
     </a>
     <nav class="nav-links" aria-label="Main navigation">
       <a href="index.html">Home</a>
