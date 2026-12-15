@@ -1,17 +1,5 @@
-# NexGen Engineering Consultants Pty Ltd
-# robots.txt — REV 16 — 2026-05-23
-# Allow all reputable search engines to fully crawl the site
-
+# NexGen Engineering - robots.txt
 User-agent: *
 Allow: /
 
-# Block specific paths only if needed (none currently)
-# Disallow: /private/
-# Disallow: /admin/
-
-# Sitemap location (tells Google where to find all your URLs)
 Sitemap: https://nexgen-engineering.com.au/sitemap.xml
-
-# Crawl-delay only for aggressive bots (Bing respects this)
-User-agent: Bingbot
-Crawl-delay: 1
