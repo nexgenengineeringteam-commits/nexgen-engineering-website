@@ -1,0 +1,1433 @@
+{
+ "stormwater-drainage-osd-melbourne.html": {
+  "title": "Stormwater, OSD & LPOD Drainage Design Melbourne | NexGen Engineering",
+  "desc": "Stormwater, on-site detention (OSD) and legal point of discharge (LPOD) design for Melbourne building permits and council approval.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/services.html",
+     "url": "https://www.nexgen-engineering.com.au/services.html",
+     "name": "Engineering Services | Structural Design, BIM, Site Inspection | NexGen Melbourne",
+     "description": "Structural design, civil drainage, BIM documentation & CDE setup, site inspection, rectification and certification support. Melbourne structural and civil engineering consultancy with five clear service packages from budget 2D design to full BIM-led documentation.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "about.html": {
+  "title": "Hamed Jafaripour RPEV, Director | NexGen Engineering Melbourne",
+  "desc": "Hamed Jafaripour, Director of NexGen Engineering. RPEV-registered, NER-listed, MIEAust qualified. Master of BIM and Master of Engineering. 18+ years international and Australian structural engineering practice.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/about.html",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "name": "About Hamed Jafaripour | Director | NexGen Engineering Consultants",
+     "description": "Hamed Jafaripour, Director of NexGen Engineering. RPEV-registered, NER-listed, MIEAust qualified. Master of BIM and Master of Engineering. 18+ years international and Australian structural engineering practice.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "contact.html": {
+  "title": "Contact & Request a Quote | NexGen Engineering Doncaster East",
+  "desc": "Request a fee proposal for structural design, drainage, inspections or BIM in Melbourne. Enquiry form, email and WhatsApp. We aim to reply in one business day.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/contact.html",
+     "url": "https://www.nexgen-engineering.com.au/contact.html",
+     "name": "Contact NexGen Engineering | Melbourne Structural & BIM Consultant",
+     "description": "Contact NexGen Engineering for structural design, civil drainage, BIM coordination, or site inspection in Melbourne and across Australia. Response within one business day. Online enquiry form, WhatsApp, email.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "projects.html": {
+  "title": "Project Experience: Residential, Commercial & Industrial | NexGen Engineering",
+  "desc": "NexGen commissions and the Director’s experience: homes, industrial buildings, schools, commercial sites, retrofit and multi-storey concrete structures.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/projects.html",
+     "url": "https://www.nexgen-engineering.com.au/projects.html",
+     "name": "Project Portfolio | 20+ Engineering Projects | NexGen Engineering Melbourne",
+     "description": "NexGen Engineering portfolio: residential, commercial, industrial, education, healthcare, retrofit and international BIM projects across Victoria, Queensland, Western Australia and globally. BIM-led structural documentation.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "index.html": {
+  "title": "Structural & Civil Drainage Engineers Melbourne | NexGen Engineering",
+  "desc": "Melbourne structural and civil engineering consultancy led by a registered engineer. Structural design, drainage, inspections, BIM and fabrication detailing.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants | Structural · Civil Drainage · BIM Melbourne",
+     "description": "Structural engineering, civil drainage design, and BIM-led documentation for residential, commercial and industrial projects in Melbourne, Victoria. RPEV, NER, MIEAust qualified. Australia-wide.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "services.html": {
+  "title": "Structural, Stormwater Drainage & BIM Services Melbourne | NexGen Engineering",
+  "desc": "Structural engineering, stormwater and OSD design, inspections, BIM and fabrication detailing in Melbourne, with four clear documentation levels.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/services.html",
+     "url": "https://www.nexgen-engineering.com.au/services.html",
+     "name": "Engineering Services | Structural Design, BIM, Site Inspection | NexGen Melbourne",
+     "description": "Structural design, civil drainage, BIM documentation & CDE setup, site inspection, rectification and certification support. Melbourne structural and civil engineering consultancy with five clear service packages from budget 2D design to full BIM-led documentation.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "structural-engineer-doncaster-manningham.html": {
+  "title": "Structural Engineer Doncaster & Manningham | NexGen Engineering",
+  "desc": "Registered structural engineer for Doncaster, Templestowe, Bulleen and the City of Manningham: homes, extensions, retaining walls, footings and permits.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/services.html",
+     "url": "https://www.nexgen-engineering.com.au/services.html",
+     "name": "Engineering Services | Structural Design, BIM, Site Inspection | NexGen Melbourne",
+     "description": "Structural design, civil drainage, BIM documentation & CDE setup, site inspection, rectification and certification support. Melbourne structural and civil engineering consultancy with five clear service packages from budget 2D design to full BIM-led documentation.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "capabilities.html": {
+  "title": "Capability Statement | NexGen Engineering Melbourne",
+  "desc": "NexGen Engineering capability statement, revision E: services, delivery model, project experience, registrations and team. Read it online or download the PDF.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/services.html",
+     "url": "https://www.nexgen-engineering.com.au/services.html",
+     "name": "Engineering Services | Structural Design, BIM, Site Inspection | NexGen Melbourne",
+     "description": "Structural design, civil drainage, BIM documentation & CDE setup, site inspection, rectification and certification support. Melbourne structural and civil engineering consultancy with five clear service packages from budget 2D design to full BIM-led documentation.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ },
+ "footing-movement-crack-inspection-melbourne.html": {
+  "title": "Cracked Walls & Footing Movement Inspections Melbourne | NexGen Engineering",
+  "desc": "Independent structural inspections for cracked walls and footing movement in Melbourne. Photo-documented reports with the likely cause and a practical fix.",
+  "graph": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "ProfessionalService",
+     "@id": "https://www.nexgen-engineering.com.au/#business",
+     "name": "NexGen Engineering Consultants Pty Ltd",
+     "alternateName": "NexGen Engineering",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "logo": "https://www.nexgen-engineering.com.au/assets/nexgen-logo-square-header.png",
+     "image": "https://www.nexgen-engineering.com.au/assets/hero-bim-background.jpg",
+     "description": "Melbourne-based structural, civil drainage and BIM-led engineering consultancy. RPEV, NER, MIEAust qualified. Servicing Victoria, Queensland, Western Australia and international projects.",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1096 Doncaster Road",
+      "addressLocality": "Doncaster East",
+      "addressRegion": "VIC",
+      "postalCode": "3109",
+      "addressCountry": "AU"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.778,
+      "longitude": 145.144
+     },
+     "areaServed": [
+      {
+       "@type": "State",
+       "name": "Victoria"
+      },
+      {
+       "@type": "State",
+       "name": "Queensland"
+      },
+      {
+       "@type": "State",
+       "name": "Western Australia"
+      },
+      {
+       "@type": "State",
+       "name": "New South Wales"
+      },
+      {
+       "@type": "Country",
+       "name": "Australia"
+      }
+     ],
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "08:30",
+       "closes": "18:00"
+      }
+     ],
+     "founder": {
+      "@id": "https://www.nexgen-engineering.com.au/about.html#hamed"
+     },
+     "sameAs": [],
+     "knowsAbout": [
+      "Structural Engineering",
+      "Civil Drainage Design",
+      "BIM Coordination",
+      "Revit Documentation",
+      "Site Inspection",
+      "Construction Defect Assessment",
+      "Heritage Retrofit",
+      "Performance-Based Design",
+      "Industrial Foundation Design"
+     ],
+     "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ABN",
+      "value": "48 615 538 059"
+     }
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.nexgen-engineering.com.au/about.html#hamed",
+     "name": "Hamed Jafaripour",
+     "jobTitle": "Director, NexGen Engineering Consultants",
+     "worksFor": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "image": "https://www.nexgen-engineering.com.au/assets/director-hardhat.jpg",
+     "url": "https://www.nexgen-engineering.com.au/about.html",
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "Registered Professional Engineer of Victoria (RPEV)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Registration",
+       "name": "National Engineering Register (NER)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Professional Membership",
+       "name": "Member, Institution of Engineers Australia (MIEAust)"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Engineering"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "Degree",
+       "name": "Master of Building Information Modelling (BIM)"
+      }
+     ],
+     "knowsAbout": [
+      "Structural Engineering",
+      "BIM Coordination",
+      "Digital Engineering Workflows",
+      "Revit",
+      "ETABS",
+      "SAFE",
+      "Performance-Based Design"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.nexgen-engineering.com.au/services.html",
+     "url": "https://www.nexgen-engineering.com.au/services.html",
+     "name": "Engineering Services | Structural Design, BIM, Site Inspection | NexGen Melbourne",
+     "description": "Structural design, civil drainage, BIM documentation & CDE setup, site inspection, rectification and certification support. Melbourne structural and civil engineering consultancy with five clear service packages from budget 2D design to full BIM-led documentation.",
+     "isPartOf": {
+      "@id": "https://www.nexgen-engineering.com.au/#website"
+     },
+     "about": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.nexgen-engineering.com.au/#website",
+     "url": "https://www.nexgen-engineering.com.au/",
+     "name": "NexGen Engineering Consultants",
+     "publisher": {
+      "@id": "https://www.nexgen-engineering.com.au/#business"
+     },
+     "inLanguage": "en-AU"
+    }
+   ]
+  }
+ }
+}

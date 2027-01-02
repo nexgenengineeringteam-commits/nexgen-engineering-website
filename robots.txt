@@ -1,5 +1,5 @@
-# NexGen Engineering - robots.txt
 User-agent: *
 Allow: /
+Disallow: /_src/
 
-Sitemap: https://nexgen-engineering.com.au/sitemap.xml
+Sitemap: https://www.nexgen-engineering.com.au/sitemap.xml

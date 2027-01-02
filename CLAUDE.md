@@ -1,0 +1,1 @@
+Read DESIGN.md before changing this site. Edit `_src/`, rebuild, then test in a browser at 320, 390, 768, 1024, 1440 and 1920 px. Never commit to `main` without the owner's approval: `main` is the live website.
