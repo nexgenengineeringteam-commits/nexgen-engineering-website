@@ -135,7 +135,7 @@ export function mount(host, opt = {}) {
   const bg = new BufferGeometry(); const B = [-6.5, 49, -12, 14.5]; bg.setAttribute('position', new Float32BufferAttribute([B[0], 0, B[2], B[1], 0, B[2], B[1], 0, B[2], B[1], 0, B[3], B[1], 0, B[3], B[0], 0, B[3], B[0], 0, B[3], B[0], 0, B[2]], 3));
   const bl = new LineSegments(bg, new LineDashedMaterial({ color: 0x6f8fb3, dashSize: 1.5, gapSize: .7, transparent: true, opacity: .8 })); bl.computeLineDistances(); root.add(bl);
 
-  let az = opt.az ?? -.62, el = opt.el ?? .36, view = opt.view || 'all', cur = { ...VIEW[view] }, from = cur, to = cur, t0 = 0, raf = 0, build0 = -1, ghostO = opt.ghost ?? 0, vel = 0, drag = null, aim = az, alive = true;
+  let az = opt.az ?? -.62, el = opt.el ?? .36, view = opt.view || 'all', cur = { ...VIEW[view] }, from = cur, to = cur, t0 = 0, raf = 0, build0 = -1, ghostO = opt.ghost ?? 0, vel = 0, drag = null, aim = az, alive = true, bp = -1, off = 0;
   function frame() {
     const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false);
     cam.aspect = w / h; const fit = 62 / Math.min(cam.aspect, 1.62), D = (fit / 2) / Math.tan(cam.fov * Math.PI / 360) * (1 / 1.0);
@@ -143,21 +143,27 @@ export function mount(host, opt = {}) {
     cam.position.set(Math.sin(-az) * Math.cos(el) * r, Math.sin(el) * r + 2, Math.cos(az) * Math.cos(el) * r); cam.lookAt(opt.lx || 0, opt.ly ?? 2, 0); cam.updateProjectionMatrix();
   }
   const ease = t => 1 - Math.pow(1 - t, 4);
+  /* scroll build: structure, then drainage, then the architect's envelope, then everything together */
+  const SEQ = ['footings', 'slab', 'columns', 'wingcols', 'rafters', 'core', 'floors', 'joists', 'bracing', 'purlins', 'deck', 'pits', 'pipes', 'tank', 'gutters', 'skin', 'glass'];
+  const START = Object.fromEntries(SEQ.map((k, i) => [k, i < 11 ? .03 + i * .026 : i < 15 ? .335 + (i - 11) * .05 : .64 + (i - 15) * .04]));
+  const KEYS = [[0, 1, 0, 0], [.33, 1, 0, 0], [.4, .42, 1, 0], [.58, .42, 1, 0], [.68, .6, .45, .32], [.8, .6, .45, .32], [.9, 1, 1, .07], [1, 1, 1, .07]];
+  const mixAt = p => { let i = 1; while (i < KEYS.length - 1 && p > KEYS[i][0]) i++; const a = KEYS[i - 1], b = KEYS[i], t = Math.min(1, Math.max(0, (p - a[0]) / (b[0] - a[0]))); return { s: a[1] + (b[1] - a[1]) * t, d: a[2] + (b[2] - a[2]) * t, a: a[3] + (b[3] - a[3]) * t }; };
   function paint(now) {
     for (const key of ORDER) {
       const q = parts[key]; let o = cur[q.grp], rise = 0; if (key === 'gutters' && o < .14) o = 0;
       if (build0 >= 0) { const i = ORDER.indexOf(key), t = Math.min(1, Math.max(0, (now - build0 - i * 120) / 700)); o *= Math.min(1, t * 1.6); rise = (1 - ease(t)) * (key === 'footings' || q.grp === 'd' && key !== 'gutters' ? -2.2 : 2.6); }
+      if (bp >= 0) { const t = Math.min(1, Math.max(0, (bp - START[key]) / .07)); o *= Math.min(1, t * 1.5); rise = (1 - ease(t)) * (key === 'footings' || q.grp === 'd' && key !== 'gutters' ? -3 : 4.5); }
       q.g.position.y = rise; q.m.opacity = o; q.lm.opacity = Math.min(1, o * (q.grp === 'a' ? 2.2 : 1)); q.g.visible = o > .004; q.m.depthWrite = q.grp !== 'a' && o > .5;
     }
-    gm.opacity = build0 >= 0 ? .5 * (1 - Math.min(1, Math.max(0, (now - build0 - 1500) / 1000))) : ghostO; gg.visible = gm.opacity > .004;
+    gm.opacity = build0 >= 0 ? .5 * (1 - Math.min(1, Math.max(0, (now - build0 - 1500) / 1000))) : bp >= 0 ? .34 * (1 - Math.min(1, bp / .34)) : ghostO; gg.visible = gm.opacity > .004;
     frame(); renderer.render(scene, cam);
   }
   function tick(now) {
     raf = 0; let more = false;
     if (t0) { const t = Math.min(1, (now - t0) / 380), e = ease(t); cur = { s: from.s + (to.s - from.s) * e, d: from.d + (to.d - from.d) * e, a: from.a + (to.a - from.a) * e }; if (t < 1) more = true; else t0 = 0; }
     if (build0 >= 0) { if (now - build0 > ORDER.length * 120 + 900) build0 = -1; more = true; }
-    if (!drag && Math.abs(vel) > .0002) { az += vel; aim = az; vel *= .93; more = true; }
-    if (Math.abs(aim - az) > .0006) { az += (aim - az) * (drag ? .35 : .06); more = true; }
+    if (!drag && bp < 0 && Math.abs(vel) > .0002) { az += vel; aim = az; vel *= .93; more = true; }
+    if (Math.abs(aim - az) > .0006) { az += (aim - az) * (drag ? .35 : bp >= 0 ? .14 : .06); more = true; }
     paint(now); if (more && alive) ask();
   }
   function ask() { if (!raf && alive) raf = requestAnimationFrame(tick); }
@@ -166,12 +172,13 @@ export function mount(host, opt = {}) {
   if (!opt.still) {
     host.addEventListener('pointerdown', e => { if (e.button) return; drag = { x: e.clientX, a: az }; vel = 0; host.setPointerCapture(e.pointerId); host.classList.add('is-drag'); });
     host.addEventListener('pointermove', e => { if (!drag) return; const a = drag.a + (e.clientX - drag.x) * .0052; vel = (a - aim) * .35; aim = a; ask(); });
-    const end = () => { if (!drag) return; drag = null; host.classList.remove('is-drag'); ask(); };
+    const end = () => { if (!drag) return; off += aim - drag.a; drag = null; host.classList.remove('is-drag'); ask(); };
     host.addEventListener('pointerup', end); host.addEventListener('pointercancel', end);
   }
   cv.addEventListener('webglcontextlost', e => { e.preventDefault(); alive = false; host.dispatchEvent(new CustomEvent('model-lost')); });
   const api = {
     setView(v) { if (!VIEW[v]) return; from = { ...cur }; to = VIEW[v]; t0 = performance.now(); ask(); },
+    scrub(p) { bp = Math.min(1, Math.max(0, p)); cur = mixAt(bp); if (!drag) { aim = -1.2 + bp * .78 + off; } ask(); },
     nudge(d) { aim = az + d; vel = 0; ask(); },
     assemble() { build0 = performance.now(); ask(); },
     now() { paint(performance.now()); return cv; }, reset() { aim = base; ask(); }

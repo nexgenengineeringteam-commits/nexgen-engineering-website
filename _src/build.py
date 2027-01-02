@@ -3,7 +3,7 @@
 import json, re, html, pathlib, sys
 SRC=pathlib.Path(__file__).parent; OUT=SRC.parent; META=json.loads((SRC/'meta.json').read_text('utf8'))
 BASE='https://www.nexgen-engineering.com.au/'; MAIL='admin@nexgen-engineering.com.au'; WA='https://wa.me/61428619259'; MAP='https://maps.app.goo.gl/oAN5bYqvKxr8TdjGA'
-V='20270102'
+V='20270103'
 from PIL import Image
 def size(f):
     with Image.open(OUT/f) as i: return i.size
@@ -21,14 +21,19 @@ def header(page):
     li=''.join(f'<li><a href="{u}"{" aria-current=page" if u==page else ""}>{t}</a></li>' for u,t in NAV)
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="hd navy"><div class="wrap hd__in">
-<a class="brand" href="index.html"><img src="assets/img/crest.webp" width="127" height="112" alt=""><span>NexGen Engineering<span>Consultants Pty Ltd</span></span></a>
+<a class="brand" href="index.html"><img src="assets/img/crest.webp" width="127" height="112" alt=""><span>NexGen Engineering<b class="cx"> Consultants</b><span>Structural, civil<b class="cx"> drainage</b>, BIM</span></span></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><i></i><span>Menu</span></button>
 <nav class="nav" id="nav" aria-label="Main"><ul>{li}<li><a class="btn btn--sm" href="contact.html"{" aria-current=page" if page=="contact.html" else ""}>Request a fee proposal</a></li></ul></nav>
 </div></header>'''
-def closing(h='Tell us about your project.',p='Send the drawings you have, or a few photos and a short description. We aim to reply within one business day.',q=''):
-    return f'''<section class="sec close navy" id="contact"><div class="wrap grid">
-<h2 class="c7">{h}</h2>
-<div class="c5 from8 stack"><p class="lead">{p}</p><div class="acts"><a class="btn" href="contact.html{q}">Request a fee proposal</a><a class="tlink" href="mailto:{MAIL}">{MAIL}</a></div></div>
+PAUSE='<button class="pause" type="button" aria-pressed="false"><i></i><span>Pause motion</span></button>'
+def film(name='emblem-charge',eager=False,small=False):
+    """the brand emblem clip: poster first, the clip is fetched only when it is about to be seen"""
+    s=f'<source media="(max-width:61.99rem)" srcset="assets/img/{name}-s.webp" width="640" height="496">' if small else ''
+    return f'<div class="film" aria-hidden="true" data-film="{name}"{" data-small" if small else ""}><picture>{s}<img src="assets/img/{name}.webp" width="1280" height="496" alt=""{" fetchpriority=high" if eager else " loading=lazy decoding=async"}></picture></div>'
+def closing(h='Start your <em>project.</em>',p='Send the drawings you have, or a few photos and a short description. We aim to reply within one business day.',q=''):
+    return f'''<section class="sec close navy" id="contact">{film()}<div class="wrap">
+<h2 class="rv">{h}</h2>
+<div class="stack rv" style="margin-top:1.5rem;--i:1"><p class="lead">{p}</p><div class="acts"><a class="btn" href="contact.html{q}">Request a fee proposal</a><a class="tlink" href="mailto:{MAIL}">{MAIL}</a></div></div>
 </div></section>'''
 FOOT=f'''<footer class="ft navy"><div class="wrap">
 <div class="ft__g">
@@ -38,7 +43,7 @@ FOOT=f'''<footer class="ft navy"><div class="wrap">
 <div><h2>Contact</h2><address><a href="mailto:{MAIL}">{MAIL}</a><br><a href="{WA}" target="_blank" rel="noopener">WhatsApp +61 428 619 259</a><br><a href="{MAP}" target="_blank" rel="noopener">1096 Doncaster Road, Doncaster East VIC 3109</a><br>Office and correspondence, by appointment</address>
 </div>
 </div>
-<div class="ft__legal"><p>© 2016–2027 NexGen Engineering Consultants Pty Ltd. ABN 48 615 538 059. All rights reserved.</p>
+<div class="ft__legal">{PAUSE}<p>© 2016–2027 NexGen Engineering Consultants Pty Ltd. ABN 48 615 538 059. All rights reserved.</p>
 <p>Engineering services are subject to agreed scope, available information, site conditions, applicable Australian Standards, authority requirements and written proposal acceptance. Information on this website is general in nature and does not constitute project-specific engineering advice.</p></div>
 </div></footer>'''
 
@@ -67,13 +72,13 @@ def page(name,body,title=None,desc=None,head='',foot=True):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#0a1828">
+<meta name="theme-color" content="#081423">
 <meta property="og:type" content="website"><meta property="og:site_name" content="NexGen Engineering Consultants"><meta property="og:locale" content="en_AU">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}assets/og-nexgen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Illustrative structural and stormwater model by NexGen Engineering">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/vazirmatn-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/plex-sans-italic.woff2" as="font" type="font/woff2" crossorigin>
 {head}<link rel="stylesheet" href="css/site.css?v={V}">
 <script>document.documentElement.classList.add('js')</script>
 <script src="js/site.js?v={V}" defer></script>

@@ -13,34 +13,58 @@
     matchMedia('(min-width:62rem)').addEventListener('change', e => e.matches && set(false));
   }
 
-  /* hero model: stills first, live 3D on capable desktops */
-  const st = $('.stage');
-  if (st) {
-    const imgs = Object.fromEntries($$('img[data-view]', st).map(i => [i.dataset.view, i])), cap = $('#layer-text'), btns = $$('.seg button');
-    let api = null, view = 'all';
-    const load = i => { if (i && i.dataset.src) { i.srcset = i.dataset.srcset; i.src = i.dataset.src; delete i.dataset.src; } return i; };
-    const show = v => { const i = load(imgs[v]); const go = () => { if (view === v && !api) Object.values(imgs).forEach(x => x.classList.toggle('on', x === i)); }; i.complete && i.naturalWidth ? go() : i.addEventListener('load', go, { once: true }); };
-    btns.forEach(b => b.addEventListener('click', () => {
-      view = b.dataset.view; btns.forEach(x => x.setAttribute('aria-pressed', x === b)); cap.textContent = b.dataset.text;
-      api ? api.setView(view) : show(view);
-    }));
-    const live = !calm && matchMedia('(min-width:62rem) and (pointer:fine)').matches && !(navigator.connection && navigator.connection.saveData) && !/HeadlessChrome-nogl/.test(navigator.userAgent);
-    const still = () => { if (!api) show(view); };
-    if (live) {
-      const start = () => import(st.dataset.model).then(m => {
-        api = m.mount(st, { zoom: .86, lx: 1.5, ly: 1.2 }); const cv = $('canvas', st);
-        api.assemble(); cv.classList.add('on'); Object.values(imgs).forEach(x => x.classList.remove('on')); if (view !== 'all') api.setView(view);
-        st.addEventListener('model-lost', () => { api = null; cv.remove(); show(view); });
-      }).catch(still);
-      const idle = window.requestIdleCallback || (f => setTimeout(f, 200));
-      const boot = () => idle(start, { timeout: 1500 });
-      d.readyState === 'complete' ? boot() : addEventListener('load', boot);
-    } else if (calm) still(); else setTimeout(still, 700);
-  }
+  /* one switch for everything that loops */
+  const root = d.documentElement, films = [], pb = $$('.pause');
+  const pause = o => { root.classList.toggle('paused', o); pb.forEach(b => { b.setAttribute('aria-pressed', o); $('span', b).textContent = o ? 'Play motion' : 'Pause motion'; }); films.forEach(f => f()); };
+  if (calm) pb.forEach(b => b.hidden = true);
+  pb.forEach(b => b.addEventListener('click', () => pause(!root.classList.contains('paused'))));
+  const seen = (els, fn, opt) => { if (!els.length) return; const o = new IntersectionObserver(es => es.forEach(e => fn(e.target, e.isIntersecting, o)), opt); els.forEach(x => o.observe(x)); };
 
-  /* needs list: the drawing follows the row in focus */
-  const nv = $('.needs__view');
-  if (nv) $$('.need').forEach((a, n) => { const on = () => { $$('.need').forEach(x => x.classList.toggle('on', x === a)); $$('img', nv).forEach((i, k) => i.classList.toggle('on', k === n)); }; a.addEventListener('pointerenter', e => e.pointerType !== 'touch' && on()); a.addEventListener('focus', on); });
+  /* brand film: poster first, the clip only when near and only when motion is welcome */
+  const lean = navigator.connection && navigator.connection.saveData, wide = matchMedia('(min-width:62rem)').matches;
+  if (!calm && !lean) addEventListener('load', () => seen($$('.film'), (f, on) => {
+    let v = $('video', f);
+    if (on && !v) {
+      v = d.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.disablePictureInPicture = true; v.tabIndex = -1;
+      v.src = `assets/video/${f.dataset.film}${!wide && 'small' in f.dataset ? '-s' : ''}.mp4`;
+      v.addEventListener('playing', () => v.classList.add('on'), { once: true }); f.append(v);
+      films.push(() => { root.classList.contains('paused') || !f._on ? v.pause() : v.play().catch(() => {}); });
+    }
+    f._on = on; films.forEach(x => x());
+  }, { rootMargin: '120px' }));
+
+  /* service drawings: draw once, then move only while in view */
+  seen($$('.art'), (a, on) => { a.classList.toggle('live', on); if (on) a.classList.add('seen'); }, { threshold: .15 });
+
+  /* light follows the pointer across a card */
+  $$('.card').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); }));
+
+  /* headings and cards rise once */
+  if (calm) $$('.rv').forEach(x => x.classList.add('in')); else seen($$('.rv'), (x, on, o) => { if (on) { x.classList.add('in'); o.unobserve(x); } }, { rootMargin: '0px 0px -8% 0px' });
+
+  /* years count up */
+  $$('[data-n]').forEach(x => { if (calm) return; const n = +x.dataset.n, t0 = performance.now() + 500, f = t => { const k = Math.min(1, Math.max(0, (t - t0) / 1300)); x.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))) + '+'; k < 1 && requestAnimationFrame(f); }; requestAnimationFrame(f); });
+
+  /* the gold strip speeds up a little with the scroll */
+  const tk = $('.tick__t');
+  if (tk && !calm) { let y = scrollY, r = 1, on = false; const an = () => tk.getAnimations()[0], ease = () => { r += (1 - r) * .06; const a = an(); a && a.updatePlaybackRate(r); Math.abs(r - 1) > .02 ? requestAnimationFrame(ease) : on = false; }; addEventListener('scroll', () => { r = Math.min(5, 1 + Math.abs(scrollY - y) * .06); y = scrollY; if (!on) { on = true; requestAnimationFrame(ease); } }, { passive: true }); }
+
+  /* the model builds as the page scrolls: live 3D on capable desktops, stills elsewhere */
+  const sc = $('.scene');
+  if (sc && !calm) {
+    const st = $('.scene__stage', sc), beats = $$('.beats li', sc), imgs = $$('img', st), bar = $('.bar', sc); let api = null, p = 0, cur = -1, want = 0, raf = 0;
+    sc.classList.add('run');
+    const load = i => { if (i.dataset.src) { i.srcset = i.dataset.srcset; i.src = i.dataset.src; delete i.dataset.src; } };
+    const step = n => { if (n === cur) return; cur = n; beats.forEach((b, k) => b.classList.toggle('on', k === n)); if (!api) imgs.forEach((i, k) => i.classList.toggle('on', k === n)); };
+    const draw = () => { raf = 0; p += (want - p) * .16; if (Math.abs(want - p) < .0008) p = want; bar.style.setProperty('--p', p); api && api.scrub(p); step(p < .36 ? 0 : p < .62 ? 1 : p < .84 ? 2 : 3); if (p !== want) raf = requestAnimationFrame(draw); };
+    const read = () => { const r = sc.getBoundingClientRect(), h = r.height - innerHeight; want = Math.min(1, Math.max(0, (-r.top + innerHeight * .25) / (h + innerHeight * .25))); if (!raf) raf = requestAnimationFrame(draw); };
+    addEventListener('scroll', read, { passive: true }); addEventListener('resize', read); read(); step(0);
+    const live = wide && matchMedia('(pointer:fine)').matches && !lean;
+    seen([sc], (x, on, o) => {
+      if (!on) return; o.disconnect(); imgs.forEach(load);
+      if (live) import(st.dataset.model).then(m => { api = m.mount(st, { zoom: .84, lx: 1, ly: 1.4 }); const cv = $('canvas', st); cv.classList.add('on'); imgs.forEach(i => i.classList.remove('on')); api.scrub(p); st.addEventListener('model-lost', () => { api = null; cv.remove(); cur = -1; read(); }); }).catch(() => {});
+    }, { rootMargin: '900px' });
+  }
 
   /* coordination drawing */
   const cs = $('.coord svg');
